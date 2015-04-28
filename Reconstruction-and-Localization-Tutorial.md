@@ -9,6 +9,8 @@ A reconstruction of Branch Street, Arroyo Grande, CA is contained in the village
 
 These commands should be run from the village2-11 directory.
 
+## Reconstruction ##
+
 ### Extracting features ###
 
 usage:
@@ -21,54 +23,95 @@ example:
 
 ### Matching features ###
 
-LinearMatch
-usage: LinearMatch <file in> <file out> <num neighbors>
-example: LinearMatch features.xml matches.xml 5
-Organizing matches into tracks
+usage:
 
-MakeTracks
-usage: MakeTracks <file in> <file out>
-example: MakeTracks matches.xml tracks.xml
-Bootstrapping the reconstruction from two images
+    LinearMatch <file in> <file out> <num neighbors>
 
-Bootstrap
-usage: Bootstrap <file in> <file out> <min step>
-example: Bootstrap tracks.xml bootstrap.xml 3
-Adding the remaining images to the reconstruction
+example:
 
-AddImages
-usage: AddImages <file in> <file out>
-example: AddImages bootstrap.xml added.xml
-Estimating the normal vectors
+    LinearMatch features.xml matches.xml 5
 
-EstimateNormals
-usage: EstimateNormals <file in> <file out>
-example: EstimateNormals added.xml reconstruction.xml
-Producing a 3D model file -- can be opened in MeshLab
+### Organizing matches into tracks ###
 
-MakePLY
-usage: MakePLY [<name of xml file without .xml>]
-example: MakePLY reconstruction
-Model-based camera tracking
+usage:
+
+    MakeTracks <file in> <file out>
+
+example:
+
+    MakeTracks matches.xml tracks.xml
+
+### Bootstrapping the reconstruction from two images ###
+
+usage:
+
+    Bootstrap <file in> <file out> <min step>
+example:
+
+    Bootstrap tracks.xml bootstrap.xml 3
+
+### Adding the remaining images to the reconstruction ###
+
+usage:
+
+    AddImages <file in> <file out>
+
+example:
+
+    AddImages bootstrap.xml added.xml
+
+### Estimating the normal vectors ###
+
+usage:
+
+    EstimateNormals <file in> <file out>
+
+example:
+
+    EstimateNormals added.xml reconstruction.xml
+
+### Producing a 3D model file -- can be opened in MeshLab ###
+
+usage:
+
+    MakePLY [<name of xml file without .xml>]
+
+example:
+
+    MakePLY reconstruction
+
+## Model-based camera tracking ##
 
 These commands should be run from the VillageDataset directory.
 
-example: cd ..
-Localizing some images in a sequence
+### Localizing some images in a sequence ###
 
-TestLocalizer
-usage: TestLocalizer <reconstruction> <query> <step>
-output: localized.xml
-example: TestLocalizer village2-11 village17.xml 100
-Tracking the complete sequence
+usage:
 
-TestTracker
-usage: TestTracker <reconstruction> <localized query>
-output: tracked.xml
-example: TestTracker village2-11 localized.xml
-Viewing the tracked sequence
+    TestLocalizer <reconstruction> <query> <step>
 
-RenderTrack
-usage: RenderTrack <reconstruction> <tracked query>
+example:
+
+    TestLocalizer village2-11 village17.xml 100
+
+### Tracking the complete sequence ###
+
+usage:
+
+    TestTracker <reconstruction> <localized query>
+
+example:
+
+    TestTracker village2-11 localized.xml
+
+### Viewing the tracked sequence ###
+
+usage:
+
+    RenderTrack <reconstruction> <tracked query>
+
 Push p to toggle display of the 3D points.
-example: RenderTrack village2-11 tracked.xml
+
+example:
+
+    RenderTrack village2-11 tracked.xml
