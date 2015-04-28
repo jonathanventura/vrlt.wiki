@@ -1,4 +1,4 @@
-VRLT includes apps which help to register a 3D reconstruction with OpenStreetMap data.
+VRLT includes programs to register a 3D reconstruction with OpenStreetMap data.
 
 1. The first step of geo-registration is to align the 3D model's up vector with gravity using the EstimateVertical program.  This will finding vertical line segments, estimate the common vertical vanishing point, and rotate the model to match.
 
