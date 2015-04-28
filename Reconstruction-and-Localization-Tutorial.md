@@ -1,20 +1,26 @@
-Tutorial
+Download the example dataset [here.](http://jventura.net/sites/default/files/VillageDataset.zip)
 
 A reconstruction of Branch Street, Arroyo Grande, CA is contained in the village2-11 directory. Also, two iPad videos taken while walking on the sidewalk are included in the iPad directory. The following command-line examples show how to:
 
-Build the reconstruction using the SfMPipeline tools
-Localize and track the iPad videos using TestLocalizer and TestTracker
-View the results using RenderTrack
-Structure-from-motion reconstruction
+* Build the reconstruction using the SfMPipeline tools
+* Localize and track the iPad videos using TestLocalizer and TestTracker
+* View the results using RenderTrack
+* Structure-from-motion reconstruction
 
 These commands should be run from the village2-11 directory.
 
-example: cd village2-11
+example:
+
+    cd village2-11
+
 Extracting features
 
 ExtractSIFT
-usage: ExtractSIFT <file in> <file out>
-example: ExtractSIFT images.xml features.xml
+usage:
+    ExtractSIFT <file in> <file out>
+example:
+    ExtractSIFT images.xml features.xml
+
 Matching features
 
 LinearMatch
