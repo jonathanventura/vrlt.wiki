@@ -9,10 +9,6 @@ A reconstruction of Branch Street, Arroyo Grande, CA is contained in the village
 
 These commands should be run from the village2-11 directory.
 
-example:
-
-    cd village2-11
-
 Extracting features
 
 ExtractSIFT
