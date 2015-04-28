@@ -3,5 +3,5 @@ VRLT: Visual Reconstruction and Localization Toolkit
 ===
 
 Tutorials:
-- Reconstruction and localization tutorial
-- 
+1 Reconstruction and localization tutorial
+2 
