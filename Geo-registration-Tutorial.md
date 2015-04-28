@@ -17,4 +17,4 @@ VRLT includes programs to register a 3D reconstruction with OpenStreetMap data.
  * b run automatic non-linear refinement -- can hold this down until it converges
  * q save result and quit
 
-5. After AlignOSM, the reconstruction will be correctly translated, rotated and scaled to be geo-registered and in meter units.  Because storing the reconstruction in actual UTM coordinates leads to precision issues, center coordinates in UTM is removed from the reconstruction and stored in the XML header.
+5. After AlignOSM, the reconstruction will be correctly translated, rotated and scaled to be geo-registered and in meter units.  Because storing and using the reconstruction in actual UTM coordinates leads to precision issues, center coordinates in UTM is removed from the reconstruction and stored in the XML header.
