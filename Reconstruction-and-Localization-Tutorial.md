@@ -12,8 +12,11 @@ These commands should be run from the village2-11 directory.
 ### Extracting features ###
 
 usage:
+
     ExtractSIFT <file in> <file out>
+
 example:
+
     ExtractSIFT images.xml features.xml
 
 ### Matching features ###
