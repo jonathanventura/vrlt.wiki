@@ -9,15 +9,14 @@ A reconstruction of Branch Street, Arroyo Grande, CA is contained in the village
 
 These commands should be run from the village2-11 directory.
 
-Extracting features
+### Extracting features ###
 
-ExtractSIFT
 usage:
     ExtractSIFT <file in> <file out>
 example:
     ExtractSIFT images.xml features.xml
 
-Matching features
+### Matching features ###
 
 LinearMatch
 usage: LinearMatch <file in> <file out> <num neighbors>
