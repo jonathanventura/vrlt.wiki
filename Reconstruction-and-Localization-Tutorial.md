@@ -13,70 +13,70 @@ These commands should be run from the village2-11 directory.
 
 ### Extracting features ###
 
-usage:
+Usage:
 
     ExtractSIFT <file in> <file out>
 
-example:
+Example:
 
     ExtractSIFT images.xml features.xml
 
 ### Matching features ###
 
-usage:
+Usage:
 
     LinearMatch <file in> <file out> <num neighbors>
 
-example:
+Example:
 
     LinearMatch features.xml matches.xml 5
 
 ### Organizing matches into tracks ###
 
-usage:
+Usage:
 
     MakeTracks <file in> <file out>
 
-example:
+Example:
 
     MakeTracks matches.xml tracks.xml
 
 ### Bootstrapping the reconstruction from two images ###
 
-usage:
+Usage:
 
     Bootstrap <file in> <file out> <min step>
-example:
+Example:
 
     Bootstrap tracks.xml bootstrap.xml 3
 
 ### Adding the remaining images to the reconstruction ###
 
-usage:
+Usage:
 
     AddImages <file in> <file out>
 
-example:
+Example:
 
     AddImages bootstrap.xml added.xml
 
 ### Estimating the normal vectors ###
 
-usage:
+Usage:
 
     EstimateNormals <file in> <file out>
 
-example:
+Example:
 
     EstimateNormals added.xml reconstruction.xml
 
 ### Producing a 3D model file -- can be opened in MeshLab ###
 
-usage:
+Usage:
 
     MakePLY [<name of xml file without .xml>]
 
-example:
+Example:
 
     MakePLY reconstruction
 
@@ -86,32 +86,32 @@ These commands should be run from the VillageDataset directory.
 
 ### Localizing some images in a sequence ###
 
-usage:
+Usage:
 
     TestLocalizer <reconstruction> <query> <step>
 
-example:
+Example:
 
     TestLocalizer village2-11 village17.xml 100
 
 ### Tracking the complete sequence ###
 
-usage:
+Usage:
 
     TestTracker <reconstruction> <localized query>
 
-example:
+Example:
 
     TestTracker village2-11 localized.xml
 
 ### Viewing the tracked sequence ###
 
-usage:
+Usage:
 
     RenderTrack <reconstruction> <tracked query>
 
 Push p to toggle display of the 3D points.
 
-example:
+Example:
 
     RenderTrack village2-11 tracked.xml
