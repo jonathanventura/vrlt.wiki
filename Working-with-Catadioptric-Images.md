@@ -23,4 +23,4 @@ Example usage:
 
     ExtractImagesCatadioptric calib.txt video 0 10 1000 images.xml
 
-This will read calibration from calib.txt and un-warp images from video directory.  Images are expected to be named with format <image directory>/DSC%05d.JPG .   The step indicates the step between frames, i.e. the above will take frames 0,10,20,...,1000. 
+This will read calibration from calib.txt and un-warp images from video directory.  Images are expected to be named with format `<image directory>/DSC%05d.JPG` .   The step indicates the step between frames, i.e. the above will take frames 0,10,20,...,1000. 
