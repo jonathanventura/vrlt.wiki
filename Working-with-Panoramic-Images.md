@@ -7,7 +7,7 @@ The package assumes that panoramic image width is twice the height (360 degrees 
 Depending on the camera used, you might capture a video or a sequence of images.  If you have a video, you can easily extract frames from it with the following:
 
     mkdir frames;
-    ffmpeg -i video.mp4 -qscale 1 video/DSC%05d.JPG;
+    ffmpeg -i video.mp4 -qscale 1 video/R%07d.JPG;
 
 ### Image un-warping ###
 
@@ -19,4 +19,4 @@ Example usage:
 
     ExtractImagesSpherical video 0 10 1000 images.xml
 
-This will un-warp images from the video directory.  Images are expected to be named with format `<image directory>/DSC%05d.JPG` .   The `<step>` indicates the step between frames, e.g. the above will take frames 0,10,20,...,1000. 
+This will un-warp images from the video directory.  Images are expected to be named with format `<image directory>/R%07d.JPG` (this is what the Ricoh Theta produces).   The `<step>` indicates the step between frames, e.g. the above will take frames 0,10,20,...,1000. 
