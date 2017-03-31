@@ -1,4 +1,4 @@
-The package allows for 3D reconstruction from equirectangular (spherical) panorama images (such as produced by Ricoh Theta and most other panoramic cameras).  Each panoramic image will be un-warped into perspective (pinhole) images for processing in the reconstruction pipeline.
+The package allows for 3D reconstruction from spherical panorama images (such as produced by Ricoh Theta and most other panoramic cameras).  Each panoramic image will be un-warped into perspective (pinhole) images for processing in the reconstruction pipeline.
 
 The package assumes that panoramic image width is twice the height (360 degrees horizontally and 180 degrees vertically).
 
@@ -11,7 +11,7 @@ Depending on the camera used, you might capture a video or a sequence of images.
 
 ### Image un-warping ###
 
-The ExtractImagesSpherical program takes as input a directory of images and outputs un-warped images and a corresponding .xml file.  No calibration is necessary as the parameters of the equi-rectangular projection are inferred from the image size.
+The ExtractImagesSpherical program takes as input a directory of images and outputs un-warped images and a corresponding .xml file.  No calibration is necessary as the parameters are inferred from the image size.
 
     ExtractImagesSpherical <image directory> <begin index> <step> <end index> <file out>
 
